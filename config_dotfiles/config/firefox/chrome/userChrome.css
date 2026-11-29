@@ -14,6 +14,15 @@
   --focus-outline-color: #d8a657 !important;
   --urlbar-results-hover-bgcolor: #d4a359 !important;
   --urlbar-results-hover-bgcolor-hover: #d4a359 !important;
+
+  --button-hover-bgcolor: #f6c657 !important;
+  --button-active-bgcolor: #d8a657 !important;
+  --button-background-color-hover: #f6c657 !important;
+  --button-background-color-active: #d8a657 !important;
+  --menuitem-hover-background-color: #f6c657 !important;
+  --panel-item-hover-bgcolor: #f6c657 !important;
+  --arrowpanel-dimmed: #f6c657 !important;
+  --arrowpanel-dimmed-further: #d8a657 !important;
 }
 
 @media (-moz-windows-accent-color) {
@@ -31,10 +40,15 @@
   min-width: 50px !important;
   max-width: 180px !important;
   margin-left: 2px !important;
+  margin-bottom: 5px !important;
 }
 
 #tabbrowser-tabs:not([vertical]) .tab-stack {
   margin-inline: 0 !important;
+}
+
+.browserContainer {
+  border: 0px !important;
 }
 
 .tabbrowser-tab .tab-background {
@@ -85,4 +99,35 @@
 
 #appMenu-popup panelview {
   background-color: #222222 !important;
+  --accent-color: #f6c657 !important;
+}
+
+#PanelUI-menu-button:hover .toolbarbutton-badge-stack {
+  background-color: #d8a657 !important;
+  color: #202020 !important;
+  fill: #202020 !important;
+}
+
+#appMenu-popup .subviewbutton:not([disabled]):hover,
+#appMenu-popup toolbarbutton:not([disabled]):hover,
+panelview .subviewbutton:not([disabled]):hover,
+panelview toolbarbutton:not([disabled]):hover,
+menupopup
+  > :is(menuitem, menu):not([disabled]):is(:hover, [_moz-menuactive="true"]) {
+  appearance: none !important;
+  background-color: #d8a657 !important;
+  color: #202020 !important;
+  fill: #202020 !important;
+  font-weight: bold;
+}
+
+#appMenu-popup .subviewbutton:not([disabled]):hover > *,
+#appMenu-popup toolbarbutton:not([disabled]):hover > *,
+panelview .subviewbutton:not([disabled]):hover > *,
+menupopup
+  > :is(menuitem, menu):not([disabled]):is(:hover, [_moz-menuactive="true"])
+  > * {
+  color: #202020 !important;
+  fill: #202020 !important;
+  font-weight: bold;
 }

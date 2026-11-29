@@ -23,6 +23,24 @@
   }
 }
 
+:root {
+  /* Direct hover overrides */
+  --color-accent-primary-hover: #d8a657 !important;
+  --color-violet-desaturated-50: #d8a657 !important; /* Used for dark mode button hovers */
+  --color-violet-desaturated-10: #d8a657 !important; /* Used for light mode button hovers */
+
+  --color-violet-0: #d8a657 !important;
+  --color-violet-10: #d8a657 !important;
+  --color-violet-20: #d8a657 !important;
+  --color-violet-30: #d8a657 !important;
+  --color-violet-40: #d8a657 !important;
+  --color-violet-50: #d8a657 !important;
+  --color-violet-60: #d8a657 !important;
+  --color-violet-70: #d8a657 !important;
+  --color-violet-80: #d8a657 !important;
+  --color-violet-90: #d8a657 !important;
+}
+
 @-moz-document url-prefix("about:") {
   * {
     border-radius: 0 !important;
