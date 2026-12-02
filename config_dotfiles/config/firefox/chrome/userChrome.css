@@ -15,13 +15,14 @@
   --urlbar-results-hover-bgcolor: #d4a359 !important;
   --urlbar-results-hover-bgcolor-hover: #d4a359 !important;
 
-  --button-hover-bgcolor: #f6c657 !important;
+  --button-hover-bgcolor: #d8a657 !important;
   --button-active-bgcolor: #d8a657 !important;
-  --button-background-color-hover: #f6c657 !important;
+  --button-background-color-hover: #d8a657 !important;
   --button-background-color-active: #d8a657 !important;
-  --menuitem-hover-background-color: #f6c657 !important;
-  --panel-item-hover-bgcolor: #f6c657 !important;
-  --arrowpanel-dimmed: #f6c657 !important;
+
+  --menuitem-hover-background-color: #d8a657 !important;
+  --panel-item-hover-bgcolor: #d8a657 !important;
+  --arrowpanel-dimmed: #d8a657 !important;
   --arrowpanel-dimmed-further: #d8a657 !important;
 }
 
@@ -99,35 +100,34 @@
 
 #appMenu-popup panelview {
   background-color: #222222 !important;
-  --accent-color: #f6c657 !important;
+  --accent-color: #d8a657 !important;
+}
+
+#appMenu-popup .subviewbutton:hover {
+  font-weight: bold;
 }
 
 #PanelUI-menu-button:hover .toolbarbutton-badge-stack {
   background-color: #d8a657 !important;
   color: #202020 !important;
-  fill: #202020 !important;
 }
 
-#appMenu-popup .subviewbutton:not([disabled]):hover,
-#appMenu-popup toolbarbutton:not([disabled]):hover,
-panelview .subviewbutton:not([disabled]):hover,
-panelview toolbarbutton:not([disabled]):hover,
-menupopup
-  > :is(menuitem, menu):not([disabled]):is(:hover, [_moz-menuactive="true"]) {
-  appearance: none !important;
+toolbar toolbarbutton:hover {
+  color: #202020 !important;
+}
+
+hbox button {
+  border-color: #d8a657 !important;
+}
+
+hbox button[part="dialog-button"][dlgtype="accept"][label="Close tabs"] {
   background-color: #d8a657 !important;
-  color: #202020 !important;
-  fill: #202020 !important;
-  font-weight: bold;
+  border-color: #d8a657 !important;
 }
 
-#appMenu-popup .subviewbutton:not([disabled]):hover > *,
-#appMenu-popup toolbarbutton:not([disabled]):hover > *,
-panelview .subviewbutton:not([disabled]):hover > *,
-menupopup
-  > :is(menuitem, menu):not([disabled]):is(:hover, [_moz-menuactive="true"])
-  > * {
-  color: #202020 !important;
-  fill: #202020 !important;
-  font-weight: bold;
+.tab-audio-button {
+  display: none !important;
+}
+.tab-close-button.close-icon {
+  display: none !important;
 }
